@@ -1,0 +1,47 @@
+.background{
+    background-image: url('/image/ecom-5.jpeg');
+    width: 100%;
+    height: 700px;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: -200px;
+    
+    }
+
+.habit{
+   text-align: center;
+}
+.centre p{
+    font-size: 70px;
+    font-weight: bold;
+    color: white;
+}
+.centre{
+    position: relative;
+    top: 200px;
+}
+
+
+.typewriter::after {
+  content: "|";
+  animation: blink .8s infinite;
+}
+
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+
+
+@media (max-width: 480px){
+    .centre p{
+       font-size: 30px;
+       font-weight: bold;
+       color: white;
+   }
+}
